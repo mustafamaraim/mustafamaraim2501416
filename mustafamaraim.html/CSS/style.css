@@ -1,0 +1,64 @@
+body {
+    font-family: Arial;
+    background-color: #f2f6fc;
+    margin: 20px;
+    text-align: right;
+}
+
+h1 {
+    background-color: #1769aa;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+/* تنسيق المربع الكبير */
+.hero-box {
+  background: linear-gradient(to bottom, #9fb4cc, #c4d3e3);
+  text-align: center;
+  padding: 60px 20px;
+  direction: rtl;
+}
+
+.hero-box h1 {
+  color: #164273;
+  font-size: 32px;
+  margin-bottom: 15px;
+}
+
+.hero-box p {
+  color: #333;
+  font-size: 16px;
+  margin-bottom: 25px;
+}
+
+/* تنسيق الزرار اللي جواه */
+.action-btn {
+  background-color: #164273;
+  color: white;
+  border: none;
+  padding: 12px 28px;
+  font-size: 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.action-btn:hover {
+  background-color: #0e2c4d;
+}
+h2 {
+    color: #1769aa;
+}
+
+p {
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+button {
+    background-color: #1769aa;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+}
